@@ -1,0 +1,29 @@
+Information: The command 'report_placement' cleared the undo history. (UNDO-016)
+****************************************
+Report : report_placement
+Design : carry_select_adder_8bit
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 11:30:43 2026
+****************************************
+  ==================
+  Note: Including violations of fixed cells or between fixed pairs of cells. 
+        To ignore violations of / between fixed cells, enable -ignore_fixed. 
+  ==================
+
+  Wire length report (all)
+  ==================
+  wire length in design carry_select_adder_8bit: 272.641 microns.
+  wire length in design carry_select_adder_8bit (see through blk pins): 272.641 microns.
+
+  Physical hierarchy violations report
+  ====================================
+  Violations in design carry_select_adder_8bit:
+     0 cells have placement violation.
+
+  Voltage area violations report
+  ====================================
+  Voltage area placement violations in design carry_select_adder_8bit:
+     0 cells placed outside the voltage area which they belong to.
+
+Information: Default error view carry_select_adder_8bit_dpplace.err is created in GUI error browser. (DPP-054)
+1

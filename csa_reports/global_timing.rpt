@@ -1,0 +1,19 @@
+Warning: Scenario WORST is not configured for hold analysis: skipping. (UIC-058)
+Warning: Scenario BEST is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : global timing
+        -format { narrow }
+        -report_by design
+        -pba_mode path
+Design : carry_select_adder_8bit
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 11:30:43 2026
+****************************************
+
+No setup violations found.
+
+
+No hold violations found.
+
+
+1
